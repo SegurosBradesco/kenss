@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seguros Bradesco - Aplicativos no Google Play</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Google+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
+    <style>
+        :root {
+            --play-green: #0F9D58;
+            --play-green-dark: #0B8043;
+            --play-surface: #FFFFFF;
+            --play-on-surface: #202124;
+            --play-outline: #E0E0E0;
+            --play-shadow: 0 1px 2px rgba(0,0,0,0.1);
+        }
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Roboto', sans-serif;
+            background: #F5F5F5;
+            color: var(--play-on-surface);
+        }
+        .play-header {
+            background: white;
+            padding: 8px 16px;
+            display: flex;
+            align-items: center;
+            box-shadow: var(--play-shadow);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        .play-logo-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .play-logo {
+            height: 24px;
+        }
+        .play-store-text {
+            font-family: 'Google Sans', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            color: var(--play-on-surface);
+        }
+        .play-search {
+            flex: 1;
+            margin: 0 16px;
+            max-width: 600px;
+        }
+        .play-search input {
+            width: 100%;
+            padding: 8px 16px;
+            border: 1px solid var(--play-outline);
+            border-radius: 24px;
+            outline: none;
+        }
+        .play-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+        .app-container {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: var(--play-shadow);
+        }
+        .app-header {
+            display: flex;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+        .app-icon-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+        .app-icon {
+            width: 128px;
+            height: 128px;
+            border-radius: 16px;
+            object-fit: cover;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+        .app-title-container {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .app-title-icon {
+            width: 32px;
+            height: 32px;
+            border-radius: 4px;
+        }
+        .app-title {
+            font-family: 'Google Sans', sans-serif;
+            font-size: 24px;
+            font-weight: 500;
+            margin-bottom: 4px;
+        }
+        .app-subtitle {
+            color: #666;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+        .app-rating {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 16px;
+        }
+        .stars {
+            color: var(--play-green);
+            font-weight: bold;
+        }
+        .install-button {
+            background: var(--play-green);
+            color: white;
+            border: none;
+            border-radius: 24px;
+            padding: 10px 24px;
+            font-family: 'Google Sans', sans-serif;
+            font-size: 16px;
+            font-weight: 500;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            transition: background 0.2s;
+        }
+        .install-button:hover {
+            background: var(--play-green-dark);
+        }
+        .app-description {
+            background: #F5F5F5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+        .description-title {
+            font-size: 18px;
+            margin-bottom: 12px;
+        }
+        .screenshots {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 24px;
+            overflow-x: auto;
+            padding-bottom: 12px;
+        }
+        .screenshot {
+            min-width: 200px;
+            height: 400px;
+            border-radius: 8px;
+            object-fit: cover;
+            box-shadow: var(--play-shadow);
+        }
+        .reviews {
+            background: #F5F5F5;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 24px;
+        }
+        .review {
+            margin-bottom: 20px;
+        }
+        .review-header {
+            display: flex;
+            align-items: center;
+            margin-bottom: 8px;
+        }
+        .review-avatar {
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-right: 12px;
+        }
+        .review-name {
+            font-weight: 500;
+        }
+        .review-stars {
+            color: var(--play-green);
+            margin-left: 8px;
+        }
+        .review-date {
+            color: #666;
+            font-size: 12px;
+            margin-left: 8px;
+        }
+        .review-text {
+            color: #666;
+            line-height: 1.6;
+        }
+    </style>
+</head>
+<body>
+    <div class="play-header">
+        <div class="play-logo-container">
+            <img src="imagens/playstor.png" alt="Google Play" class="play-logo">
+            <span class="play-store-text">Google Play</span>
+        </div>
+        <div class="play-search">
+            <input type="text" placeholder="Pesquisar apps e jogos">
+        </div>
+        <img src="imagens/avatar1.png" alt="Avatar" class="play-avatar">
+    </div>
+    <div class="app-container">
+        <div class="app-header">
+            <div class="app-icon-container">
+                <img src="imagens/agi.png" alt="Seguros Bradesco" class="app-icon">
+                <div>
+                    <div class="app-title-container">
+                        <img src="imagens/agi.png" alt="Seguros Bradesco Icon" class="app-title-icon">
+                        <h1 class="app-title">Seguros Bradesco</h1>
+                    </div>
+                    <div class="app-subtitle">Bradesco - Seguros e Proteção</div>
+                    <div class="app-rating">
+                        <span class="stars">★ 4.8</span>
+                        <span>87 mil avaliações • 15M+ downloads</span>
+                    </div>
+                    <a href="../app/BradescoSeguros.apk" download="BradescoSeguros.apk">
+                        <button class="install-button">
+                            <span class="material-symbols-outlined">download</span>
+                            Instalar
+                        </button>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="app-description">
+            <h3 class="description-title">Sobre este app</h3>
+            <p>O aplicativo oficial Seguros Bradesco oferece a você a melhor experiência em seguros e proteção financeira. Com suporte 24h, coberturas personalizadas e tecnologia de ponta, garantimos a segurança dos seus dados e transações. Baixe agora e proteja o que é importante para você!</p>
+        </div>
+        <div class="screenshots">
+            <img src="imagens/foto1.png" alt="Tela do App" class="screenshot">
+        </div>
+        <div class="reviews">
+            <h3>Avaliações e comentários</h3>
+            <div class="review">
+                <div class="review-header">
+                    <img src="imagens/avatar1.png" alt="Maria S." class="review-avatar">
+                    <div class="review-name">Maria S.</div>
+                    <span class="review-stars">★★★★★</span>
+                    <span class="review-date">há 2 dias</span>
+                </div>
+                <p class="review-text">App excelente! Contratei meu seguro residencial e o suporte foi impecável. Recomendo para quem busca segurança e agilidade.</p>
+            </div>
+            <div class="review">
+                <div class="review-header">
+                    <img src="imagens/avatar2.png" alt="Carlos M." class="review-avatar">
+                    <div class="review-name">Carlos M.</div>
+                    <span class="review-stars">★★★★★</span>
+                    <span class="review-date">há 1 semana</span>
+                </div>
+                <p class="review-text">O app oferece um excelente suporte de segurança. Minha família está protegida com os seguros do Bradesco!</p>
+            </div>
+            <div class="review">
+                <div class="review-header">
+                    <img src="imagens/avatar3.png" alt="Ana P." class="review-avatar">
+                    <div class="review-name">Ana P.</div>
+                    <span class="review-stars">★★★★★</span>
+                    <span class="review-date">há 3 dias</span>
+                </div>
+                <p class="review-text">Salvou minha viagem! O seguro viagem cobriu tudo que precisei e o app é muito fácil de usar.</p>
+            </div>
+            <div class="review">
+                <div class="review-header">
+                    <img src="imagens/avatar1.png" alt="João L." class="review-avatar">
+                    <div class="review-name">João L.</div>
+                    <span class="review-stars">★★★★★</span>
+                    <span class="review-date">há 5 dias</span>
+                </div>
+                <p class="review-text">Segurança e praticidade em um só lugar. O Bradesco pensou em tudo!</p>
+            </div>
+            <div class="review">
+                <div class="review-header">
+                    <img src="imagens/avatar2.png" alt="Fernanda R." class="review-avatar">
+                    <div class="review-name">Fernanda R.</div>
+                    <span class="review-stars">★★★★★</span>
+                    <span class="review-date">há 1 mês</span>
+                </div>
+                <p class="review-text">Atendimento rápido e seguro. Nunca tive problemas com o app ou com os seguros.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
